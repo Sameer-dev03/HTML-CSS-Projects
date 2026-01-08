@@ -1,0 +1,470 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root{
+
+    --gray: #e9e9e9;
+    --green: #24CFA6;
+    --black: #212121;
+
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    color: white;
+}
+
+
+@font-face {
+    font-family: text;
+    src: url(./assets/NeueMachina-Light_gwWCZxVuQl.ttf);
+}
+
+@font-face {
+    font-family: heading;
+    src: url(./assets/HelveticaNowDisplay-Light_M4nzWhve6k\ \(1\).ttf);
+}
+
+@font-face {
+    font-family: text-bold;
+    src: url(./assets/HelveticaNowDisplay-ExtraBold_Qqt_sGOvuc_Z0ZOJEQucI.woff2);
+}
+
+.logo img{
+    width: 6vmin;
+}
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    width: 15%;
+    gap: 1rem;
+        font-size: 1.2em;
+    font-family: text;
+ 
+    width: 60%;
+    
+}
+
+
+
+
+nav{
+    display: flex;
+    justify-content: space-between  ;
+    align-items: center;
+    font-size: 14px;
+    height: 15%;
+        padding: 20px 40px;
+    
+}
+
+
+.nav-list{
+    width: 40%;
+   
+    
+}
+
+
+.nav-list ul{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+gap: 2rem;
+    list-style: none;
+}
+
+
+
+.nav-list ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
+    font-family: text;
+}
+
+.nav-list ul li .btn{
+    background-color: #24CFA6;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+
+.nav-list .mobile-nav{
+    display: none;
+    
+}
+
+/* hero section */
+
+
+.hero{
+   
+    height: 90%;
+    width: 100%;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     padding: 0px 40px;
+   }
+
+
+.left{
+    font-family: heading;
+    color: var(--gray);
+    /* background-color: chocolate; */
+          
+}
+
+
+.left h1{
+    width: 75%;
+    font-size: 2.9rem;
+}
+
+
+.tags{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: 1rem 0px;
+    
+}
+
+.tags h4{
+    background-color: var(--black);
+    padding: 1rem 1.5rem;
+    border-radius: 0.3rem;
+    font-size: 0.9rem;
+
+}
+
+.left h2{
+    font-family: text-bold;
+    font-size: 2rem;
+    margin: 60px 0px 0px 0px;
+}
+
+.left h2 b{
+    color: #009560;
+}
+
+
+.left h2 span{
+
+    text-decoration: line-through;
+    color: #cbcbcb;
+    font-size: 1.2rem;
+}
+
+
+.left h2 small{
+
+ 
+    font-size: 1.2rem;
+}
+
+.left p{
+    margin: 1px 0px;
+    font-family: text-bold;
+    color: #009560;
+}
+
+
+.left .btn{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+
+button:nth-child(1){
+    background-color: #009560;
+    padding: 0.9rem 3.5rem;
+    border: none;
+    color: white;
+    font-family: text-bold;
+    font-size: 1.2rem;
+    border-radius: 0.3rem;
+}
+
+button:nth-child(2){
+    background-color: var(--black);
+    padding: 0.9rem 3.5rem;
+    border: none;
+    color: white;
+    font-family: text-bold;
+    font-size: 1.2rem;
+    border-radius: 0.3rem;
+}
+
+.left .start{
+    display: flex;
+    font-family: text;
+    margin-top: 1rem;
+}
+
+.right{
+  
+    width: 100%;
+    height: 95%;
+border-radius: 0.5rem;
+  
+
+
+}
+
+
+.right-content {
+
+    background-color: var(--black);
+    width: 100%;
+   border-radius: 0.5rem;
+}
+
+
+.right .hero-img img{
+    width: 100%;
+    height: 100%;
+}
+
+.right .hero-img{
+    position: relative;
+}
+
+.right .hero-img i{
+    position: absolute;
+    top: 40%;
+    left: 45%;
+    
+}
+
+.right-content .detail{
+    display: flex;
+    padding: 20px 20px ;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+
+.right-content .detail h4{
+    background-color: #151515;
+    font-family: text;
+    font-size: 1rem;
+    padding: 20px 30px ;
+    border-radius: 0.4rem;
+    width: 45%;
+
+}
+
+.right-content .detail h4 span{
+    color: #009560;
+}
+
+
+    .hero-img i{
+        font-size: 5rem;
+    }
+
+
+
+@media (max-width:1300px) {
+
+    .nav-list ul li a{
+        display: none;
+    }
+
+    
+    .nav-list .mobile-nav{
+        display: flex;
+                gap: 1.5rem;
+                justify-content: flex-end;
+        font-size: 35px;
+    }
+
+    
+.logo p{
+    font-size: 1rem;
+    font-family: text;
+}
+
+.logo img{
+    width: 8vmin;
+}
+.left h1{
+    width: 100%;
+    font-size: 2rem;
+}
+
+.tags{
+    width: 100%;
+}
+
+.right-content .detail h4{
+   
+       font-size: 10px;
+    padding: 18px 10px ;
+            border-radius: 0.4rem;
+    width: 45%;
+
+}
+
+
+.right-content .detail{
+    display: flex;
+    padding: 10px 5px ;
+    white-space: wrap;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.right-content .detail h4 small{
+    display: none;
+}
+
+
+.right-content {
+
+    background-color: var(--black);
+    width: 100%;
+   border-radius: 0.5rem;
+}
+
+.left .btn{
+   width: 100%;
+}
+
+
+button:nth-child(1){
+    background-color: #009560;
+    padding: 0.9rem 1rem;
+
+    font-size: 1.2rem;
+  
+    width: 50%;
+}
+
+button:nth-child(2){
+        padding: 0.9rem 1rem;
+    
+    width: 50%;
+    
+}
+
+.left .start,p{
+    width: 100%;
+    font-size: 0.8rem;
+}
+
+
+.left .start p{
+    width: 50%;
+}
+
+
+    
+}
+
+@media (max-width:900px){
+
+    .hero{
+   
+    
+      grid-template-columns:  1fr;
+        /* padding: 0px 40px; */
+   }
+
+   .right{
+    order: 1;
+   }
+.left{
+    order: 2;
+    margin-top: 1rem;
+    
+}
+
+
+
+.left h1{
+    width: 100%;
+    font-size: 2rem;
+}
+
+.tags{
+    width: 100%;
+}
+
+.right-content .detail h4{
+   
+       font-size: 10px;
+    padding: 18px 10px ;
+            border-radius: 0.4rem;
+    width: 45%;
+
+}
+
+
+.right-content .detail{
+    display: flex;
+    padding: 10px 5px ;
+    white-space: wrap;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.right-content .detail h4 small{
+    display: none;
+}
+
+
+.right-content {
+
+    background-color: var(--black);
+    width: 100%;
+   border-radius: 0.5rem;
+}
+
+.left .btn{
+   width: 100%;
+}
+
+
+button:nth-child(1){
+    background-color: #009560;
+    padding: 0.9rem 1rem;
+
+    font-size: 1.2rem;
+  
+    width: 50%;
+}
+
+button:nth-child(2){
+        padding: 0.9rem 1rem;
+    
+    width: 50%;
+    
+}
+
+.left .start,p{
+    width: 100%;
+    font-size: 0.8rem;
+}
+
+
+.left .start p{
+    width: 50%;
+}
+
+
+
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid 2</title>
+
+    <style>
+
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#main{
+height: 100%;
+width: 100%;
+    display: grid;
+    grid-template-columns: 300px auto;
+    grid-template-rows: 100px auto 100px;
+    grid-template-areas: "header header"
+                           "side section"
+                           " footer footer";
+
+}
+
+.box{
+    background-color: brown;
+    border: 1px solid white;
+}
+
+
+.box:nth-child(1){
+    background-color: brown;
+    grid-area: header;
+}
+
+.box:nth-child(2){
+    background-color: salmon;
+    grid-area: side;
+}
+
+.box:nth-child(3){
+    background-color: blue;
+    grid-area: section;
+}
+
+.box:nth-child(4){
+    background-color: coral;
+    grid-area: footer ;
+}
+
+    </style>
+</head>
+<body>
+
+    <div id="main">
+
+<div class="box">Header </div>
+<div class="box">side bar </div>
+<div class="box">section </div>
+<div class="box">Footer</div>
+
+
+    </div>
+    
+</body>
+</html>

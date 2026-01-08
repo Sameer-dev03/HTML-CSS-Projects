@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+@font-face {
+    font-family: same;
+    src: url(./Frightmare-Demo.otf);
+}
+
+
+h1{
+    font-family: same;
+    color: rgba(255, 255, 255, 0.949);
+    font-size: 140px;
+    text-align: center;
+    font-weight: 200;
+}
+
+
+
+button{
+    padding: 10px 30px;
+    background-color: transparent;
+    font-family: same;
+    border: 1px solid white;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    border-radius: 20px;
+    margin-top: 25px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    
+}
+
+.hero{
+    height: 100%;
+    width: 100%;
+    background: url(./house-5601509_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    text-align: center;
+    
+}

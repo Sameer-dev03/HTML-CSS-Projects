@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    width: 100%;
+    height: 100%;
+
+}
+
+
+
+main{
+
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 100%;
+    display: flex   ;
+    gap: 10px;
+
+
+
+    section{
+        height: 100%;
+        background-color: rebeccapurple;
+        border: 1px solid black;
+        flex-grow: 1;
+        position: relative;
+        overflow: hidden;   
+         
+
+
+
+
+        div{
+            background: linear-gradient( to top , black, transparent);
+            height: 30%;
+            width: 100%;
+            position: absolute;
+            bottom: -50%;
+            transition: all  0.5s  ease-in-out;
+            padding: 15px;
+
+
+            h1{
+                color: white;
+            }
+
+
+            button{
+                background: linear-gradient(red , black);
+                color: white;
+                text-decoration: none;
+                border: none;
+                padding: 10px 15px;
+                margin-top: 10px;
+
+            }
+                  
+        }
+
+        &:hover div{
+           position: absolute;
+            bottom: 0%;
+
+        }
+
+
+        
+
+    }
+
+   section:hover{
+
+                flex-grow: 2;
+                transition: 0.5s;
+
+            }
+
+           
+
+            section:nth-child(1){
+                   background: url(./1pic.jpg);   
+                   background-size: cover;    
+        }
+
+            section:nth-child(2){
+                   background: url(./2pic.jpg);   
+                   background-size: cover;    
+        }
+
+
+            section:nth-child(3){
+                   background: url(./3pic.jpg);   
+                   background-size: cover;   
+                   
+                   
+                   button{
+
+                     background: linear-gradient(rgb(10, 218, 10)  , black);
+                     
+                   }
+        }
+
+            section:nth-child(4){
+                   background: url(./4pic.jpg);   
+                   background-size: cover;    
+
+
+                     button{
+
+                     background: linear-gradient(rgb(8, 99, 245) , black);
+                     
+                   }
+        }
+
+            section:nth-child(5){
+                   background: url(./5pic.jpg);   
+                   background-size: cover;    
+
+                      button{
+
+                     background: linear-gradient(rgb(245, 75, 8) , black);
+                     
+                   }
+        }
+
+
+         section:nth-child(6){
+                   background: url(./6pic.png);   
+                   background-size: cover;    
+
+
+                      button{
+
+                     background: linear-gradient(rgb(143, 12, 12) , black);
+                     
+                   }
+        }
+
+
+
+}

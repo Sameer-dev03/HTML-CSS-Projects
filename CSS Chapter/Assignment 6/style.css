@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: same;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: lavender;
+    
+}
+
+
+main{
+    display: grid;
+    height: 100%;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 18% 40% 100%;
+    grid-template-areas: "header header"
+                          "hero-left hero-right"
+                          "hero-main hero-main";
+
+                             
+}
+
+@font-face {
+    font-family: heading;
+    src: url(./Helvetica-BoldOblique.ttf);
+}
+
+@font-face {
+    font-family: same;
+    src: url(.//Helvetica.ttf);
+}
+
+header{
+        grid-area: header;
+       padding: 20px;
+       margin: 15px;
+       background-color: #ffffff77;
+       border-radius: 15px;
+}
+
+
+
+nav .logo img{
+    width: 150px;
+}
+
+
+nav  ul{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+
+.nav-btn button:nth-child(1){
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+}
+
+.nav-btn button:nth-child(2){
+    background-color: rgb(8, 131, 254);
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+}
+
+
+
+
+.hero-left{
+    background-color: #ffffff77;
+    grid-area: hero-left;
+    font-family: heading;
+    font-size: 75px;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    padding: 35px;
+    border-top-left-radius: 15px;
+}
+
+
+
+
+
+.hero-right{
+    background-color: #ffffff77;
+    grid-area: hero-right;
+    align-content: center;
+    margin-right: 15px;
+    border-top-right-radius: 15px;
+}
+
+
+
+.hero-right button:nth-child(1){
+    background-color: rgb(8, 131, 254);
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+}
+
+.hero-right p{
+    width: 90%;
+    margin-top: 10px;
+}
+
+.hero-right button:nth-child(2){
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 2px solid rgb(8, 131, 254);
+    color: rgb(8, 131, 254);
+}
+
+
+
+.hero-main{
+    grid-area: hero-main;
+    background-color: #ffffff77;
+    margin: 0px 15px;
+    padding: 30px;
+}
+
+
+.hero-main img{
+width: 100%;
+height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+
+}
+
+
+
+.section2{
+    height: 100%;
+    width: 100%;
+   
+}
